@@ -1,0 +1,9 @@
+qiskit==2.6.2
+qiskit-aer
+quimb==1.16.0
+cotengra==0.8.4
+autoray==0.11.0
+numpy==2.4.6
+matplotlib
+torch
+mqt.ddsim

@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this software or benchmark suite, please cite the accompanying manuscript."
+title: "Gate-Level Verification and Fault Isolation of 50-Qubit Toffoli V-Chain Grover Circuits via Cycle-Severed Tensor Networks"
+type: software
+authors:
+  - family-names: "Singh"
+    given-names: "Srishti"
+    email: "srishti2107singh@gmail.com"
+    affiliation: "Rajkiya Engineering College Kannauj (RECK)"
+    orcid: "https://orcid.org/0009-0008-6941-9009"
+  - family-names: "Mishra"
+    given-names: "Prakhar"
+    email: "mishraprakhar3030@gmail.com"
+    affiliation: "Rajkiya Engineering College Kannauj (RECK)"
+    orcid: "https://orcid.org/0009-0005-3084-5017"
+  - family-names: "Patro"
+    given-names: "B. D. K."
+    email: "bdkpatro@reck.ac.in"
+    affiliation: "Rajkiya Engineering College Kannauj (RECK)"
+repository-code: "https://github.com/Scintillating2107/cycle-severed-grover-tn"
+license: MIT
+date-released: 2026-12-23
